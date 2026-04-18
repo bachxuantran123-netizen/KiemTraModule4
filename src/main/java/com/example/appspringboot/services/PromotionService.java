@@ -17,7 +17,6 @@ public class PromotionService implements IPromotionService {
 
     @Override
     public void save(Promotion p) throws Exception {
-        // Kiểm tra logic: ngày kết thúc > ngày bắt đầu ít nhất 1 ngày
         if (!p.getEndDate().isAfter(p.getStartDate())) {
             throw new Exception("Ngày kết thúc phải sau ngày bắt đầu ít nhất 1 ngày");
         }

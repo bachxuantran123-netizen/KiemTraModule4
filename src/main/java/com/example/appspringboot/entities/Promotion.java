@@ -15,11 +15,11 @@ public class Promotion {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @NotBlank(message = "Tiêu đề không được để trống") // [cite: 41]
+    @NotBlank(message = "Tiêu đề không được để trống")
     private String title;
 
     @NotNull(message = "Ngày bắt đầu không được để trống")
-    @Future(message = "Ngày bắt đầu phải lớn hơn thời gian hiện tại") // [cite: 42]
+    @Future(message = "Ngày bắt đầu phải lớn hơn thời gian hiện tại")
     @DateTimeFormat(pattern = "yyyy-MM-dd")
     private LocalDate startDate;
 
@@ -28,7 +28,7 @@ public class Promotion {
     private LocalDate endDate;
 
     @NotNull(message = "Mức giảm giá không được để trống")
-    @Min(value = 10001, message = "Mức giảm giá phải lớn hơn 10.000 VNĐ") // [cite: 44]
+    @Min(value = 10001, message = "Mức giảm giá phải lớn hơn 10.000 VNĐ")
     private Double discountRate;
 
     @NotBlank(message = "Chi tiết không được để trống")
